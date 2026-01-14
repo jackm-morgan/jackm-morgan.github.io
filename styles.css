@@ -1,0 +1,84 @@
+
+/* General Layout */
+body {
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.6;
+
+  background: #151515;  /* Gruvbox dark */
+  color: #ebdbb2;       /* Gruvbox light */
+}
+
+/* Typography */
+h1, h2 {
+  color: #fabd2f;       /* Gruvbox yellow */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 0.2em;
+}
+
+.subtitle,
+.location {
+  text-align: center;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: #ebdbb2;
+}
+
+.location {
+  font-size: 0.95rem;
+  color: #d5c4a1;
+}
+
+/* Links */
+a {
+  color: #83a598;                  /* Gruvbox blue */
+  text-decoration: underline dashed;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  color: #fb4934;                 /* Gruvbox red */
+}
+
+/* Contact link spacing */
+.contact-links a {
+  margin-right: 1em;
+}
+
+/* Section Headers */
+h2 {
+  margin-top: 1.7em;
+  margin-bottom: 0.6em;
+}
+
+/* Lists */
+ul {
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 0.4em;
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-bottom: 2px solid #ebdbb2;
+  margin: 1.8em 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 2em;
+  font-size: 0.9rem;
+  color: #928374;       /* Gruvbox gray */
+}
