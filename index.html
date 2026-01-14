@@ -4,60 +4,169 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Jack Morgan</title>
+  <meta name="description" content="Jack Morgan — MEng Aeronautical Engineering student at Durham University. Projects in UAV autonomy, LLM-driven control, and engineering design."/>
   <link rel="stylesheet" href="styles.css"/>
 </head>
 
 <body>
-  <header>
-    <h1>Jack Morgan</h1>
-    <p class="subtitle">Aeronautical Engineering MEng Student · Durham University</p>
-    <p class="location">📍 Durham, UK</p>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- 
-    <nav>
-      <a href="#about">About</a>
-      <a href="Jack Morgan CV.pdf" target="_blank">Resume</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav> 
-    -->
-    <hr/>
-  </header>
+  <div class="container">
+    <header class="header">
+      <div class="header-top">
+        <h1>Jack Morgan</h1>
+        <p class="tagline">Aeronautical Engineering MEng Student · Durham University</p>
+        <p class="location">📍 Durham, UK</p>
 
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <ul>
-        <li>MEng Aeronautical Engineering Student, Durham University — predicted First Class Honours</li>
-        <li>Student Affiliate Member of RAeS & IMechE</li>
-        <li>Senior Under Officer, Northumbrian UOTC (British Army)</li>
-        <li>My full CV: <a href="Jack Morgan CV.pdf" target="_blank">Download here</a></li>
-      </ul>
-    </section>
+        <div class="btn-row" aria-label="Primary links">
+          <a class="btn primary" href="Jack Morgan CV.pdf" target="_blank" rel="noopener noreferrer">📄 CV (PDF)</a>
+          <a class="btn" href="mailto:jack@morgans.org.uk">✉️ Email</a>
+          <a class="btn" href="https://linkedin.com/in/jack-morgan-b10491221" target="_blank" rel="noopener noreferrer">in LinkedIn</a>
+          <a class="btn" href="https://github.com/jackm-morgan" target="_blank" rel="noopener noreferrer">⌂ GitHub</a>
+        </div>
 
-    <section id="projects">
-      <h2>Projects & Research</h2>
-      <ul>
-        <li><strong>Natural Language-Guided UAV Navigation</strong> — L4 MEng capstone integrating Pixhawk, computer vision, and LLM-based autonomous flight.</li>
-        <li><strong>Autonomous Surface Vehicle for Water Quality</strong> — Designed an ASV with autonomous navigation and sampling systems.</li>
-        <li><strong>Offshore Windfarm UAV Inspection</strong> — Group design of autonomous drones for turbine inspection and structural monitoring.</li>
-        <li><strong>UAV Entrepreneurship Research</strong> — Exploring UAV design and autonomy for industrial applications.</li>
-      </ul>
-    </section>
+        <nav class="nav" aria-label="Site navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Leadership</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p class="contact-links">
-        <a href="mailto:jack@morgans.org.uk" target="_blank">Email</a>
-        <a href="https://linkedin.com/in/jack-morgan-b10491221" target="_blank">LinkedIn</a>
-        <a href="https://github.com/jackm-morgan" target="_blank">GitHub</a>
-      </p>
-    </section>
-  </main>
+      <hr/>
+    </header>
 
-  <footer>
-    <hr/>
-    <p>© 2025 Jack Morgan</p>
-  </footer>
+    <main id="main">
+      <section id="about">
+        <h2>About</h2>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Snapshot</h3>
+            <ul>
+              <li>MEng Aeronautical Engineering Student, Durham University — predicted First Class Honours</li>
+              <li>Student Affiliate Member of RAeS &amp; IMechE</li>
+              <li>Senior Under Officer, Northumbrian UOTC (British Army)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Interests</h3>
+            <p>
+              Autonomy &amp; control, UAV navigation, human–robot interaction, applied ML, and
+              engineering design with a focus on safety and real-world deployment.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects &amp; Research</h2>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Talk-to-Fly: Natural Language-Guided UAV Navigation Using Large Language Models</h3>
+            <p>
+              MEng Dissertation Project. Using LLMs to make UAV flight accessible and efficient.
+            </p>
+            <a href="https://www.github.com/jackm-morgan/Talk-to-Fly">Link</a> ·
+            <div class="tags" aria-label="Project tags">
+              <span class="tag">Pixhawk / MAVLink</span>
+              <span class="tag">Python</span>
+              <span class="tag">SITL + real flight</span>
+              <span class="tag">LLMs</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Autonomous Surface Vehicle for Water Quality</h3>
+            <p>
+              Designed an ASV platform with autonomous navigation for water-quality sampling missions.
+            </p>
+            <div class="tags" aria-label="Project tags">
+              <span class="tag">Autonomy</span>
+              <span class="tag">Sensors</span>
+              <span class="tag">System integration</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Offshore Windfarm UAV Inspection (Group Design)</h3>
+            <p>
+              Concept design of autonomous drones for turbine inspection and monitoring in offshore windfarms.
+            </p>
+            <div class="tags" aria-label="Project tags">
+              <span class="tag">Inspection</span>
+              <span class="tag">Structures</span>
+              <span class="tag">Operations &amp; risk</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>UAV Entrepreneurship Research</h3>
+            <p>
+              Exploring UAV design and autonomy pathways for industrial applications and future commercialisation.
+            </p>
+            <div class="tags" aria-label="Project tags">
+              <span class="tag">Research</span>
+              <span class="tag">Industry</span>
+              <span class="tag">Product thinking</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2>Leadership</h2>
+        <div class="card">
+          <ul>
+            <li>Senior Under Officer, Northumbrian UOTC (British Army)</li>
+            <li>Achieved gold and silver medals in Exercise Cambrian Patrol</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Software</h3>
+            <div class="tags" aria-label="Software skills">
+              <span class="tag">Python</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Git</span>
+              <span class="tag">MATLAB</span>
+              <span class="tag">LaTeX</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Engineering</h3>
+            <div class="tags" aria-label="Engineering skills">
+              <span class="tag">UAV systems</span>
+              <span class="tag">Control</span>
+              <span class="tag">Integration &amp; Testing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+          <p>
+            <a href="mailto:jack@morgans.org.uk">jack@morgans.org.uk</a> ·
+            <a href="https://linkedin.com/in/jack-morgan-b10491221" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+            <a href="https://github.com/jackm-morgan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <hr/>
+      <p>© 2026 Jack Morgan</p>
+    </footer>
+  </div>
 </body>
 </html>
